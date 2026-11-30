@@ -1172,3 +1172,4 @@ verifie,type,depart,destination,aller,retour,avant,apres,statut,introuvable_n,co
 2026-11-29,l,BRU,CAI,2027-08-02,2027-08-16,366,366,ok,0,Aegean
 2026-11-29,l,AMS,CAI,2027-08-15,2027-08-29,366,366,ok,0,TAROM
 2026-11-29,l,ORY,LAX,2027-04-19,2027-04-24,611,598,ok,0,French bee
+2026-11-30,l,ORY,CAI,2027-04-15,2027-04-22,286,280,ok,0,Vueling
