@@ -3,7 +3,7 @@ name: Court courrier (week-ends)
 on:
   schedule:
     # 4 lancements par jour (heures UTC), décalés pour ne jamais tourner en même temps que le long courrier
-    - cron: "0 0,6,12,18 * * *"
+    - cron: "17 0,6,12,18 * * *"
   workflow_dispatch:       # permet de le lancer à la main (bouton "Run workflow")
 
 permissions:
