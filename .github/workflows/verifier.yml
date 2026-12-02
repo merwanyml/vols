@@ -3,7 +3,7 @@ name: Vérification des prix
 on:
   schedule:
     # 4 fois par jour (heures UTC)
-    - cron: "40 1,7,13,19 * * *"
+    - cron: "52 1,7,13,19 * * *"
   workflow_dispatch:       # permet de le lancer à la main (bouton "Run workflow")
 
 permissions:
