@@ -1941,3 +1941,4 @@ verifie,type,depart,destination,aller,retour,avant,apres,statut,introuvable_n,co
 2026-12-16,l,CDG,BLR,2027-07-16,2027-07-30,638,660,hausse,0,Gulf Air
 2026-12-16,l,ORY,CAI,2027-04-12,2027-04-19,383,383,ok,0,Iberia
 2026-12-16,l,CDG,TBS,2027-04-12,2027-04-22,256,262,ok,0,Lufthansa City Airlines/ Lufthansa
+2026-12-18,l,AMS,SSH,2027-04-14,2027-04-19,289,235,baisse,0,easyJet
