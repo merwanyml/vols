@@ -1966,3 +1966,4 @@ verifie,type,depart,destination,aller,retour,avant,apres,statut,introuvable_n,co
 2026-12-21,l,CDG,DEL,2027-08-15,2027-08-29,633,600,baisse,0,LOT
 2026-12-21,l,ORY,SID,2027-04-14,2027-04-21,310,288,baisse,0,Tap Air Portugal
 2026-12-21,l,ORY,TAS,2027-07-01,2027-07-15,601,612,ok,0,LOT
+2026-12-21,l,CDG,PTP,2027-04-12,2027-04-19,618,623,ok,0,Air France
