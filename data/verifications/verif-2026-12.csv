@@ -1967,3 +1967,6 @@ verifie,type,depart,destination,aller,retour,avant,apres,statut,introuvable_n,co
 2026-12-21,l,ORY,SID,2027-04-14,2027-04-21,310,288,baisse,0,Tap Air Portugal
 2026-12-21,l,ORY,TAS,2027-07-01,2027-07-15,601,612,ok,0,LOT
 2026-12-21,l,CDG,PTP,2027-04-12,2027-04-19,618,623,ok,0,Air France
+2026-12-22,l,CDG,SFO,2027-04-10,2027-04-15,555,558,ok,0,Aer Lingus
+2026-12-22,l,CDG,JFK,2027-04-16,2027-04-21,452,466,hausse,0,Aer Lingus
+2026-12-22,l,AMS,SID,2027-04-15,2027-04-22,239,208,baisse,0,easyJet
